@@ -1,9 +1,7 @@
-Table of Contents
-
-- [[Installation]]
-- [[Configuration]]
+- Installation
+- Configuration
   - [[Instrumentation]]
-- [[Usage]]
+- Usage
   - [[Indice Configuration]]
     - [[Mapping & settings]]
     - [[Text analysis]]
@@ -29,7 +27,7 @@ Table of Contents
     - [[Transform aggregations]]
     - [[Responses]]
     - [[Loading records]]
-  - [[Model integration]]
+  - Model integration
     - [[Add Caoutsearch to your models]]
     - [[Index records]]
       - [[Index multiple records]]
