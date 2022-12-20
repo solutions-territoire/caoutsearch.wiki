@@ -29,13 +29,13 @@
     - [[Loading records]]
   - Model integration
     - [[Add Caoutsearch to your models]]
-    - [[Index records]]
+    - Index records
       - [[Index multiple records]]
       - [[Index single records]]
       - [[Delete documents]]
       - [[Automatic Callbacks]]
       - [[Asynchronous methods]]
-    - [[Search for records]]
+    - Search for records
       - [[Search API]]
       - [[Pagination]]
       - [[Total count]]
