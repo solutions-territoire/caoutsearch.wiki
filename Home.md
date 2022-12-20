@@ -1,19 +1,19 @@
 Table of Contents
 
-- [[Installation]]
-- [[Configuration]]
+- Installation
+- Configuration
   - [[Instrumentation]]
-- [[Usage]]
+- Usage
   - [[Indice Configuration]]
     - [[Mapping & settings]]
     - [[Text analysis]]
     - [[Versionning]]
-  - [[Index Engine]]
+  - Index Engine
     - [[Properties]]
     - [[Partial updates]]
     - [[Eager loading]]
     - [[Interdependencies]]
-  - [[Search Engine]]
+  - Search Engine
     - [[Queries]]
     - [[Filters]]
       - [[Default filter]]
@@ -29,15 +29,15 @@ Table of Contents
     - [[Transform aggregations]]
     - [[Responses]]
     - [[Loading records]]
-  - [[Model integration]]
+  - Model integration
     - [[Add Caoutsearch to your models]]
-    - [[Index records]]
+    - Index records
       - [[Index multiple records]]
       - [[Index single records]]
       - [[Delete documents]]
       - [[Automatic Callbacks]]
       - [[Asynchronous methods]]
-    - [[Search for records]]
+    - Search for records
       - [[Search API]]
       - [[Pagination]]
       - [[Total count]]
