@@ -6,12 +6,12 @@
     - [[Mapping & settings]]
     - [[Text analysis]]
     - [[Versionning]]
-  - [[Index Engine]]
+  - Index Engine
     - [[Properties]]
     - [[Partial updates]]
     - [[Eager loading]]
     - [[Interdependencies]]
-  - [[Search Engine]]
+  - Search Engine
     - [[Queries]]
     - [[Filters]]
       - [[Default filter]]
