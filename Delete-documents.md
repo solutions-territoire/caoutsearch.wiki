@@ -7,7 +7,7 @@ Article.where(id: 123).delete_indexed_documents
 Article.find(123).delete_index
 ````
 
-If a record is already deleted from the database, you can still delete its document.
+If a record is already deleted from the database, you can still delete its document with its ID.
 
 ````ruby
 Article.delete_index(123)
