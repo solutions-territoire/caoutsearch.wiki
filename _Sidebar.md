@@ -22,6 +22,7 @@
       - [[GeoPoint filter]]
     - [[Full-text query]]
     - [[Custom filters]]
+    - [[Contexts]]
     - [[Orders]]
     - [[Aggregations]]
     - [[Transform aggregations]]
